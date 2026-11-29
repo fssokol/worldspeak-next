@@ -196,14 +196,14 @@ export default function WilanowPage() {
           </div>
           <h1 className="mt-5 text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">
             {!language
-              ? "Jakiego języka chcesz się uczyć?"
+              ? "Angielski i hiszpański w Wilanowie"
               : lecturer
                 ? `Zajęcia: ${lecturerInfo[lecturer].name}`
                 : "Wybierz lektora"}
           </h1>
           <p className="mt-4 text-lg leading-8 text-slate-600">
             {!language
-              ? "Najpierw wybierz język, a potem pokażemy dostępnych lektorów."
+              ? "Kursy językowe w Warszawie-Wilanowie dla dzieci, młodzieży i dorosłych. Wybierz język, a następnie lektora i zajęcia."
               : lecturer
                 ? "Wybierz konkretne zajęcia. Każdy przycisk prowadzi bezpośrednio do właściwych zapisów w Strefie Zajęć."
                 : "Wybierz osobę prowadzącą, aby zobaczyć konkretne grupy i zajęcia."}
@@ -224,7 +224,7 @@ export default function WilanowPage() {
                 Język angielski
               </h2>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                Zajęcia z Wiktorią Symeczko, Alicją Gołaszewską, Weroniką Krych lub Zuzanną Towarek-Gutierrez.
+                Angielski dla przedszkolaków i uczniów, przygotowanie do egzaminu ósmoklasisty, konwersacje dla licealistów i dorosłych oraz lekcje indywidualne.
               </p>
               <div className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#7a20f2]">
                 Wybierz angielski
@@ -244,7 +244,7 @@ export default function WilanowPage() {
                 Język hiszpański
               </h2>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                Hiszpański z Alicją Gołaszewską lub Zuzanną Towarek-Gutierrez.
+                Hiszpański dla dzieci, młodzieży i dorosłych oraz lekcje indywidualne.
               </p>
               <div className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#7a20f2]">
                 Wybierz hiszpański
