@@ -8,11 +8,11 @@ export default function HeroSection() {
       <div className="relative mx-auto grid max-w-7xl gap-10 px-4 pb-14 pt-5 sm:px-6 sm:pb-16 sm:pt-7 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:px-8 lg:pb-24 lg:pt-10">
         <div>
           <h1 className="max-w-4xl text-5xl font-bold leading-[1.02] tracking-tight text-slate-950 lg:text-7xl">
-            Zacznij naukę języka z Worldspeak!
+            Angielski i hiszpański w Warszawie
           </h1>
 
           <p className="mt-7 max-w-2xl text-lg leading-8 text-slate-600 lg:text-xl">
-            Kursy językowe dla dzieci, młodzieży, dorosłych i firm.
+            Worldspeak – szkoła językowa dla dzieci, młodzieży, dorosłych i firm. Ucz się w Wilanowie, na Mokotowie lub online.
           </p>
 
           <div className="mt-8 rounded-[1.9rem] border border-[#eadcff] bg-gradient-to-br from-white via-[#fcf9ff] to-[#f4ebff] p-6 shadow-[0_16px_40px_rgba(120,46,214,0.12)]">
@@ -36,7 +36,7 @@ export default function HeroSection() {
               href="/zajecia-online#online-form"
               className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#8b2cf5] px-5 py-3 text-sm font-semibold text-white shadow-[0_14px_30px_rgba(139,44,245,0.28)] transition hover:-translate-y-0.5 hover:bg-[#741ce8]"
             >
-              Przejdź do zajęć online
+              Sprawdź kursy językowe online
               <span aria-hidden="true">→</span>
             </Link>
           </div>
