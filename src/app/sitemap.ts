@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: `${siteUrl}/zajecia-online`,
+      url: `${siteUrl}/wilanow`,
       changeFrequency: "weekly",
       priority: 0.9,
     },
