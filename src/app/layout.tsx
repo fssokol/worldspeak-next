@@ -7,12 +7,9 @@ const siteUrl = "https://worldspeak.pl"
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Worldspeak | Szkoła językowa w Warszawie",
+  title: "Szkoła językowa Warszawa – angielski i hiszpański | Worldspeak",
   description:
-    "Worldspeak to szkoła językowa w Warszawie. Zajęcia online i stacjonarne dla dzieci, młodzieży i dorosłych.",
-  alternates: {
-    canonical: "/",
-  },
+    "Kursy angielskiego i hiszpańskiego w Worldspeak: Warszawa (Wilanów, Mokotów) i online. Zajęcia dla dzieci, młodzieży i dorosłych. Sprawdź ofertę.",
   icons: {
     icon: [
       {
@@ -30,8 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Worldspeak | Szkoła językowa w Warszawie",
     description:
-      "Zajęcia online i stacjonarne dla dzieci, młodzieży i dorosłych.",
-    url: siteUrl,
+      "Nauka języków w Warszawie (Wilanów, Mokotów) i online. Zajęcia dla dzieci, młodzieży i dorosłych.",
     siteName: "Worldspeak",
     locale: "pl_PL",
     type: "website",
