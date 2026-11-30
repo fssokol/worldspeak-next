@@ -5,7 +5,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 
-const HEADER_OFFSET = 96
+const HEADER_OFFSET = 150
 
 function scrollToElement(id: string) {
   const element = document.getElementById(id)
@@ -170,6 +170,13 @@ export default function Header() {
           Zapisz się
         </Link>
       </div>
+      <nav aria-label="Menu mobilne" className="mx-auto flex max-w-7xl gap-2 overflow-x-auto px-4 pb-3 text-sm font-semibold text-slate-700 lg:hidden">
+        <Link href="/#kursy" className="shrink-0 rounded-full border border-[#eadcff] px-3 py-2">Kursy</Link>
+        <Link href="/wilanow" className="shrink-0 rounded-full border border-[#eadcff] px-3 py-2">Wilanów</Link>
+        <Link href="/mokotow" className="shrink-0 rounded-full border border-[#eadcff] px-3 py-2">Mokotów</Link>
+        <Link href="/kursy/angielski-online" className="shrink-0 rounded-full border border-[#eadcff] px-3 py-2">Online</Link>
+        <Link href="/#onas" className="shrink-0 rounded-full border border-[#eadcff] px-3 py-2">O nas</Link>
+      </nav>
     </header>
   )
 }
