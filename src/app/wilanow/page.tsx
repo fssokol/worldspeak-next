@@ -357,7 +357,7 @@ export default function WilanowPage() {
                 <section key={lang} className="rounded-[1.6rem] border border-[#eadcff] bg-white p-6">
                   <h3 className="text-xl font-semibold text-slate-950">{lang === "angielski" ? "Angielski" : "Hiszpański"}</h3>
                   <ul className="mt-4 space-y-3">
-                    {Object.entries(courses[lang]).flatMap(([key, items]) => items.map(course => (
+                    {Object.entries(courses[lang]).flatMap(([key, items]) => (items ?? []).map(course => (
                       <li key={`${key}-${course.url}-${course.name}`}>
                         <a href={course.url} target={course.url.startsWith("https://") ? "_blank" : undefined} rel={course.url.startsWith("https://") ? "noopener noreferrer" : undefined} className="font-medium text-[#7a20f2] hover:underline">{course.name}</a>
                         <p className="text-sm text-slate-600">{lecturerInfo[key as LecturerKey].name}{course.location ? ` • ${course.location}` : ""}</p>
