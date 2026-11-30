@@ -1,7 +1,3 @@
-"use client"
-
-import { useState } from "react"
-
 const faqItems = [
   {
     id: 1,
@@ -42,8 +38,6 @@ const faqItems = [
 ]
 
 export default function FaqSection() {
-  const [openFaq, setOpenFaq] = useState<number | null>(null)
-
   return (
     <section id="faq" className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
       <div className="section-shell rounded-[2.2rem] p-5 sm:rounded-[2.6rem] sm:p-8 lg:p-10">
@@ -62,29 +56,14 @@ export default function FaqSection() {
 
         <div className="mt-10 grid gap-4 md:grid-cols-2">
           {faqItems.map((item) => (
-            <div
-              key={item.id}
-              className="rounded-[1.8rem] border border-[#eadcff] bg-white/90 p-5 shadow-[0_16px_40px_rgba(120,46,214,0.06)] sm:rounded-[2rem] sm:p-6"
-            >
-              <button
-                type="button"
-                onClick={() =>
-                  setOpenFaq(openFaq === item.id ? null : item.id)
-                }
-                className="flex w-full items-center justify-between gap-4 bg-transparent text-left text-lg font-semibold text-slate-950"
-              >
+            <details key={item.id} className="group rounded-[1.8rem] border border-[#eadcff] bg-white/90 p-5 shadow-[0_16px_40px_rgba(120,46,214,0.06)] sm:rounded-[2rem] sm:p-6">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-slate-950">
                 <span>{item.question}</span>
-                <span className="text-[#8b2cf5]">
-                  {openFaq === item.id ? "−" : "+"}
-                </span>
-              </button>
-
-              {openFaq === item.id ? (
-                <div className="mt-4">
-                  <p className="m-0 leading-8 text-slate-600">{item.answer}</p>
-                </div>
-              ) : null}
-            </div>
+                <span aria-hidden="true" className="text-[#8b2cf5] group-open:hidden">+</span>
+                <span aria-hidden="true" className="hidden text-[#8b2cf5] group-open:inline">−</span>
+              </summary>
+              <p className="mt-4 leading-8 text-slate-600">{item.answer}</p>
+            </details>
           ))}
         </div>
       </div>
