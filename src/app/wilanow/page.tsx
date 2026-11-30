@@ -348,6 +348,27 @@ export default function WilanowPage() {
             </div>
           </>
         )}
+        {!language && (
+          <section className="mt-14 border-t border-[#eadcff] pt-8">
+            <h2 className="text-3xl font-bold text-slate-950">Oferta kursów w Wilanowie</h2>
+            <p className="mt-3 max-w-3xl leading-7 text-slate-600">Zobacz rodzaje zajęć i przejdź do zapisów bezpośrednio w Strefie Zajęć. Aktualne terminy i dostępność potwierdź w systemie organizatora.</p>
+            <div className="mt-6 grid gap-5 md:grid-cols-2">
+              {(["angielski", "hiszpanski"] as const).map(lang => (
+                <section key={lang} className="rounded-[1.6rem] border border-[#eadcff] bg-white p-6">
+                  <h3 className="text-xl font-semibold text-slate-950">{lang === "angielski" ? "Angielski" : "Hiszpański"}</h3>
+                  <ul className="mt-4 space-y-3">
+                    {Object.entries(courses[lang]).flatMap(([key, items]) => items.map(course => (
+                      <li key={`${key}-${course.url}-${course.name}`}>
+                        <a href={course.url} target={course.url.startsWith("https://") ? "_blank" : undefined} rel={course.url.startsWith("https://") ? "noopener noreferrer" : undefined} className="font-medium text-[#7a20f2] hover:underline">{course.name}</a>
+                        <p className="text-sm text-slate-600">{lecturerInfo[key as LecturerKey].name}{course.location ? ` • ${course.location}` : ""}</p>
+                      </li>
+                    )))}
+                  </ul>
+                </section>
+              ))}
+            </div>
+          </section>
+        )}
       </div>
     </main>
   )
