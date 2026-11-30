@@ -5,8 +5,6 @@ import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 
-const HEADER_OFFSET = 150
-
 function scrollToElement(id: string) {
   const element = document.getElementById(id)
 
@@ -15,7 +13,7 @@ function scrollToElement(id: string) {
   }
 
   const top = Math.max(
-    element.getBoundingClientRect().top + window.scrollY - HEADER_OFFSET,
+    element.getBoundingClientRect().top + window.scrollY - (document.querySelector('header')?.offsetHeight ?? 96) - 12,
     0,
   )
 
