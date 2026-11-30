@@ -32,7 +32,7 @@ const lecturerInfo: Record<LecturerKey, { name: string; description: string; pho
   },
   zuzanna: {
     name: "Zuzanna Towarek-Gutierrez",
-    description: "Język angielski i hiszpański • zajęcia indywidualne i grupowe",
+    description: "Język angielski i hiszpański • hiszpański dla dorosłych i zajęcia indywidualne",
     photo: "/lektorzy/zuzanna-towarek-gutierrez.jpg",
   },
 }
@@ -68,18 +68,6 @@ const courses: Record<Language, Partial<Record<LecturerKey, Course[]>>> = {
         details: "Dorośli 18+ • środa, 19:30–20:30",
         location: "Branickiego 17",
         url: "https://www.strefazajec.pl/course/view/id/86848",
-      },
-      {
-        name: "Hello English",
-        details: "4–6 lat • wtorek, 16:30–17:15",
-        location: "Branickiego 17",
-        url: "https://www.strefazajec.pl/course/view/id/86855",
-      },
-      {
-        name: "English for Kids",
-        details: "7–10 lat • wtorek, 17:20–18:20",
-        location: "Branickiego 17",
-        url: "https://www.strefazajec.pl/course/view/id/86856",
       },
       {
         name: "Świetlica z angielskim – SP 358, kl. 3b",
@@ -140,18 +128,6 @@ const courses: Record<Language, Partial<Record<LecturerKey, Course[]>>> = {
         details: "Dzieci, młodzież i dorośli • termin ustalany indywidualnie",
         location: "Branickiego 17",
         url: "https://www.strefazajec.pl/instruktor/Zuzanna-Towarek",
-      },
-      {
-        name: "Język hiszpański dla dzieci",
-        details: "8–10 lat • czwartek, 17:30–18:30",
-        location: "Branickiego 17",
-        url: "https://www.strefazajec.pl/course/view/id/86867",
-      },
-      {
-        name: "Język hiszpański dla młodzieży",
-        details: "14–17 lat • czwartek, 18:35–19:35",
-        location: "Branickiego 17",
-        url: "https://www.strefazajec.pl/course/view/id/87315",
       },
       {
         name: "Język hiszpański dla dorosłych",
@@ -244,7 +220,7 @@ export default function WilanowPage() {
                 Język hiszpański
               </h2>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                Hiszpański dla dzieci, młodzieży i dorosłych oraz lekcje indywidualne.
+                Hiszpański dla dorosłych oraz lekcje indywidualne dla dzieci, młodzieży i dorosłych.
               </p>
               <div className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#7a20f2]">
                 Wybierz hiszpański
