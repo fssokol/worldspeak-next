@@ -5,8 +5,8 @@ export const coursePages = [
     description: "Zajęcia angielskiego dla przedszkolaków i uczniów w Wilanowie i na Mokotowie. Poznaj ofertę Worldspeak.",
     intro: "Szukasz angielskiego dla dziecka? W Worldspeak dobieramy zajęcia do wieku i potrzeb ucznia. W Wilanowie prowadzimy zajęcia dla przedszkolaków i uczniów, a na Mokotowie kurs English Stars dla najmłodszych.",
     sections: [
-      { title: "Angielski dla przedszkolaków", body: "Bajkowy Angielski i Hello English w Wilanowie oraz English Stars na Mokotowie łączą naukę z aktywnością. Na Mokotowie dzieci w wieku 3–6 lat poznają język przez zabawy, piosenki, ruch i opowieści." },
-      { title: "Angielski dla uczniów szkoły podstawowej", body: "English for Kids (7–10 lat) oraz Tween English (klasy 4–6) w Wilanowie to propozycje dla dzieci w wieku szkolnym. Dostępne są również zajęcia indywidualne i wybrane zajęcia świetlicowe dla uczniów SP 358." },
+      { title: "Angielski dla przedszkolaków", body: "Bajkowy Angielski w Wilanowie oraz English Stars na Mokotowie łączą naukę z aktywnością. Na Mokotowie dzieci w wieku 3–6 lat poznają język przez zabawy, piosenki, ruch i opowieści." },
+      { title: "Angielski dla uczniów szkoły podstawowej", body: "Tween English w Wilanowie to propozycja dla uczniów klas 4–6. Dostępne są również zajęcia indywidualne i wybrane zajęcia świetlicowe dla uczniów SP 358." },
     ],
     links: [{ label: "Zajęcia w Wilanowie", href: "/wilanow" }, { label: "English Stars na Mokotowie", href: "/mokotow" }],
   },
@@ -35,10 +35,10 @@ export const coursePages = [
   {
     slug: "hiszpanski",
     title: "Kurs hiszpańskiego w Warszawie – Wilanów",
-    description: "Hiszpański dla dzieci, młodzieży i dorosłych oraz lekcje indywidualne w Worldspeak w Wilanowie.",
-    intro: "Chcesz rozpocząć naukę hiszpańskiego lub rozwijać dotychczasowe umiejętności? W Wilanowie Worldspeak oferuje zajęcia grupowe dla różnych grup wiekowych oraz lekcje indywidualne.",
+    description: "Kurs hiszpańskiego dla dorosłych oraz lekcje indywidualne dla dzieci, młodzieży i dorosłych w Worldspeak w Wilanowie.",
+    intro: "Chcesz rozpocząć naukę hiszpańskiego lub rozwijać dotychczasowe umiejętności? W Wilanowie Worldspeak oferuje zajęcia grupowe dla dorosłych oraz lekcje indywidualne dla różnych grup wiekowych.",
     sections: [
-      { title: "Hiszpański dla dzieci i młodzieży", body: "Zajęcia grupowe dla dzieci w wieku 8–10 lat oraz młodzieży w wieku 14–17 lat odbywają się przy ul. Branickiego 17. Szczegóły i dostępność sprawdzisz w systemie zapisów." },
+      { title: "Indywidualny hiszpański dla dzieci i młodzieży", body: "Dla dzieci i młodzieży dostępna jest nauka indywidualna. O aktualne terminy i dostępność zajęć zapytaj lektora." },
       { title: "Hiszpański dla dorosłych i indywidualnie", body: "Kurs dla dorosłych jest propozycją dla osób rozpoczynających naukę lub wracających do hiszpańskiego. Na zajęciach można rozwijać praktyczne słownictwo i umiejętność komunikacji. O terminy indywidualne zapytaj lektora." },
     ],
     links: [{ label: "Hiszpański – wszystkie zajęcia w Wilanowie", href: "/wilanow" }, { label: "Hiszpański dla dorosłych – zapisy", href: "https://www.strefazajec.pl/course/view/id/87317" }],
