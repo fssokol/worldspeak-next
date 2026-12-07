@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { coursePages } from "@/data/coursePages"
-import { companyInfo } from "@/data/companyInfo"
+import { companyInfo, googleReviewsShareUrl } from "@/data/companyInfo"
 import ContactSection from "../sections/ContactSection"
 import FaqSection from "../sections/FaqSection"
 import HeroSection from "../sections/HeroSection"
@@ -17,12 +17,14 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "EducationalOrganization",
     "@id": "https://worldspeak.pl/#organization",
-    name: companyInfo.shortName,
+    name: "Szkoła Językowa Worldspeak",
+    alternateName: companyInfo.shortName,
     legalName: companyInfo.businessName,
     url: companyInfo.website,
     logo: "https://worldspeak.pl/logo-mark.png",
     email: companyInfo.email,
-    sameAs: [companyInfo.instagram, companyInfo.facebook],
+    telephone: "+48505138996",
+    sameAs: [companyInfo.instagram, companyInfo.facebook, googleReviewsShareUrl],
     areaServed: { "@type": "City", name: "Warszawa" },
   }
   return (
@@ -40,6 +42,11 @@ export default function Page() {
               <span className="mt-4 inline-block text-sm font-semibold text-[#7a20f2]">Zobacz kurs →</span>
             </Link>
           ))}
+          <Link href="/wilanow" className="rounded-[1.6rem] border border-[#eadcff] bg-white p-6 transition hover:border-[#caa7ff]">
+            <h3 className="text-xl font-semibold text-slate-950">Angielski i hiszpański w Wilanowie</h3>
+            <p className="mt-2 text-sm leading-6 text-slate-600">Zajęcia dla dzieci, młodzieży i dorosłych w Centrum Kultury Wilanów. Poznaj kursy i terminy zapisów.</p>
+            <span className="mt-4 inline-block text-sm font-semibold text-[#7a20f2]">Zobacz zajęcia →</span>
+          </Link>
           <Link href="/mokotow" className="rounded-[1.6rem] border border-[#eadcff] bg-white p-6 transition hover:border-[#caa7ff]">
             <h3 className="text-xl font-semibold text-slate-950">Angielski na Mokotowie</h3>
             <p className="mt-2 text-sm leading-6 text-slate-600">English Stars dla dzieci w wieku 3–6 lat w Centrum Łowicka.</p>
