@@ -76,6 +76,7 @@ export default function ContactSection() {
               topicOptions={[
                 { label: "Kontakt ogólny", value: "contact" },
                 { label: "Zajęcia online", value: "online" },
+                { label: "Worldspeak Duo – zajęcia w parach", value: "Worldspeak Duo – zajęcia w parach" },
                 { label: "Mokotów", value: "mokotow" },
                 { label: "Wilanów", value: "wilanow" },
               ]}

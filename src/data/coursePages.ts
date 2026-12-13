@@ -54,4 +54,15 @@ export const coursePages = [
     ],
     links: [{ label: "Przejdź do Worldspeak Online", href: "https://online.worldspeak.pl/zapisy" }, { label: "Zapytaj o inny termin", href: "/#kontakt" }],
   },
+  {
+    slug: "zajecia-w-parach-online",
+    title: "Worldspeak Duo – angielski i hiszpański w parach online",
+    description: "Dwa głosy. Jeden wspólny cel. Lekcje online dla dwóch osób na podobnym poziomie, 65 zł od osoby za 60 minut.",
+    intro: "Uczcie się razem z przyjacielem, partnerem lub rodzeństwem. Worldspeak Duo to zajęcia na żywo z lektorem, dużo rozmów i program dopasowany do wspólnych celów.",
+    sections: [
+      { title: "Jak wyglądają lekcje?", body: "Dwie osoby, jeden lektor i 60 minut wspólnej praktyki angielskiego lub hiszpańskiego. Ustalamy termin i dobieramy materiał do poziomu obu uczestników." },
+      { title: "Cena i zgłoszenia", body: "65 zł od osoby za 60 minut, czyli 130 zł za parę. Cztery spotkania to 260 zł od osoby. Rozliczenie według liczby zaplanowanych lekcji. Zgłoszenie jest bezpłatne; potwierdzamy dostępność i termin przed rozpoczęciem zajęć." },
+    ],
+    links: [{ label: "Poznaj Duo i zgłoś zainteresowanie", href: "/duo" }],
+  },
 ] as const
