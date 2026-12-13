@@ -87,9 +87,10 @@ export default function Page() {
           <div className="mt-8 border-t border-[#eadcff] pt-6">
             <h3 className="text-2xl font-bold text-slate-950">Worldspeak Online</h3>
             <p className="mt-2 text-sm leading-6 text-slate-600">Lekcje na żywo z lektorem. Opłata miesięczna zależy od liczby zaplanowanych zajęć.</p>
-            <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
               {[
                 {name:"Grupowe",detail:"1 lub 2 razy w tygodniu",price:35},
+                {name:"Worldspeak Duo",detail:"60 minut · 2 osoby",price:65},
                 {name:"Indywidualne",detail:"30 minut",price:70},
                 {name:"Indywidualne",detail:"45 minut",price:90},
                 {name:"Indywidualne",detail:"60 minut",price:120},
@@ -97,13 +98,14 @@ export default function Page() {
                 <article key={item.detail} className="rounded-2xl border border-[#eadcff] bg-[#fcf9ff] p-5">
                   <h4 className="font-bold text-slate-950">{item.name}</h4>
                   <p className="mt-1 text-sm text-slate-600">{item.detail}</p>
-                  <p className="mt-3 text-3xl font-bold tracking-tight text-[#591ab1]">{item.price} zł <span className="text-sm font-normal text-slate-600">/ lekcję</span></p>
-                  <p className="mt-2 text-sm text-slate-600">Przykład: 4 lekcje – {item.price * 4} zł</p>
+                  <p className="mt-3 text-3xl font-bold tracking-tight text-[#591ab1]">{item.price} zł <span className="text-sm font-normal text-slate-600">{item.name === "Worldspeak Duo" ? "/ os. / lekcję" : "/ lekcję"}</span></p>
+                  <p className="mt-2 text-sm text-slate-600">Przykład: 4 lekcje – {item.price * 4} zł{item.name === "Worldspeak Duo" ? "/os." : ""}</p>
+                  {item.name === "Worldspeak Duo" && <Link href="/zajecia-online#duo" className="mt-3 inline-block text-sm font-bold text-[#731ce6] hover:underline">Poznaj Duo →</Link>}
                 </article>
               ))}
             </div>
             <p className="mt-4 text-sm leading-6 text-slate-600">Zgłoszenie do grupy jest bezpłatne. Grupa startuje po potwierdzeniu minimum 4 uczestników; dopiero wtedy następuje płatność.</p>
-            <p className="mt-2 text-xs text-slate-600">Stawki według panelu z 4.10.2026; aktualna cena i dostępność wymagają potwierdzenia przed zapisem.</p>
+            <p className="mt-2 text-xs text-slate-600">Stawki grupowe i indywidualne według panelu z 4.10.2026. Duo – nowa oferta. Aktualna cena i dostępność wymagają potwierdzenia przed zapisem.</p>
             <a href="https://online.worldspeak.pl/zapisy" className="mt-4 inline-flex rounded-full bg-[#731ce6] px-5 py-3 text-sm font-bold text-white hover:bg-[#591ab1]">Sprawdź kursy online →</a>
           </div>
         </div>
