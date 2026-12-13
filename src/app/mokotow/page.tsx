@@ -16,6 +16,7 @@ export default function MokotowPage() {
         <p className="text-sm font-semibold uppercase tracking-widest text-[#7a20f2]">Warszawa • Mokotów</p>
         <h1 className="mt-4 text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">Angielski dla dzieci na Mokotowie</h1>
         <p className="mt-5 text-lg leading-8 text-slate-600">English Stars to zajęcia Worldspeak dla dzieci w wieku 3–6 lat w Centrum Łowicka. Dzieci poznają angielski przez gry, ruch, piosenki i opowieści.</p>
+        <p className="mt-5 text-3xl font-bold text-[#591ab1]">220 zł <span className="text-base font-normal text-slate-600">/ mies.</span></p>
         <a href="https://www.strefazajec.pl/course/view/id/89409" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex rounded-full bg-[#8b2cf5] px-6 py-3 font-semibold text-white">Sprawdź terminy i zapisy w Strefie Zajęć ↗</a>
       </section>
       <div className="mt-8 grid gap-5 md:grid-cols-2">
