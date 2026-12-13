@@ -65,6 +65,7 @@ const courses: Record<Language, Partial<Record<LecturerKey, Course[]>>> = {
         details: "15–19 lat • poniedziałek + środa, 18:30–19:30",
         location: "Branickiego 17",
         url: "https://www.strefazajec.pl/course/view/id/86846",
+        monthlyPrice: 300,
       },
       {
         name: "Fluent Conversations A2–B1",
