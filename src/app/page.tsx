@@ -64,6 +64,7 @@ export default function Page() {
               {name:"Bajkowy Angielski",place:"Wilanów · 2 × 45 min / tydz.",price:260,url:"https://www.strefazajec.pl/course/view/id/86844"},
               {name:"Tween English",place:"Wilanów · 1 × 60 min / tydz.",price:192,url:"https://www.strefazajec.pl/course/view/id/86857"},
               {name:"Egzamin ósmoklasisty",place:"Wilanów · 2 × 60 min / tydz.",price:300,url:"https://www.strefazajec.pl/course/view/id/86845"},
+              {name:"Konwersacje dla licealistów",place:"Wilanów · 2 × 60 min / tydz.",price:300,url:"https://www.strefazajec.pl/course/view/id/86846"},
               {name:"Fluent Conversations A2–B1",place:"Wilanów · 1 × 60 min / tydz.",price:192,url:"https://www.strefazajec.pl/course/view/id/86848"},
               {name:"Hiszpański dla dorosłych",place:"Wilanów · 1 × 60 min / tydz.",price:192,url:"https://www.strefazajec.pl/course/view/id/87317"},
               {name:"English Stars",place:"Mokotów · dzieci 3–6 lat",price:220,url:"https://www.strefazajec.pl/course/view/id/89409"},
@@ -82,7 +83,7 @@ export default function Page() {
               <Link href="/#kontakt" className="mt-4 inline-block text-sm font-bold text-[#731ce6] hover:underline">Zapytaj o cenę →</Link>
             </article>
           </div>
-          <p className="mt-5 text-xs leading-5 text-slate-600">Ceny wybranych zajęć według oferty organizatorów na sezon 2026/2027, sprawdzone 13.12.2026. Aktualne warunki, ewentualne dodatkowe opłaty i dostępność znajdziesz w systemie zapisów.</p>
+          <p className="mt-5 text-xs leading-5 text-slate-600">Ceny wybranych zajęć według oferty organizatorów na sezon 2026/2027, sprawdzone 13.12.2026. Niektóre kursy wymagają osobnego zakupu podręcznika. Aktualne warunki, dodatkowe opłaty i dostępność znajdziesz w systemie zapisów.</p>
         </div>
       </section>
       <WhySection />
