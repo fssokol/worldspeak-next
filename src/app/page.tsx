@@ -100,7 +100,7 @@ export default function Page() {
                   <p className="mt-1 text-sm text-slate-600">{item.detail}</p>
                   <p className="mt-3 text-3xl font-bold tracking-tight text-[#591ab1]">{item.price} zł <span className="text-sm font-normal text-slate-600">{item.name === "Worldspeak Duo" ? "/ os. / lekcję" : "/ lekcję"}</span></p>
                   <p className="mt-2 text-sm text-slate-600">Przykład: 4 lekcje – {item.price * 4} zł{item.name === "Worldspeak Duo" ? "/os." : ""}</p>
-                  {item.name === "Worldspeak Duo" && <Link href="/zajecia-online#duo" className="mt-3 inline-block text-sm font-bold text-[#731ce6] hover:underline">Poznaj Duo →</Link>}
+                  {item.name === "Worldspeak Duo" && <Link href="/duo" className="mt-3 inline-block text-sm font-bold text-[#731ce6] hover:underline">Poznaj Duo →</Link>}
                 </article>
               ))}
             </div>
