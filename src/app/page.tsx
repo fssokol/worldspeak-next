@@ -78,12 +78,34 @@ export default function Page() {
               </article>
             ))}
             <article className="rounded-2xl border border-[#eadcff] bg-white p-5">
-              <h3 className="font-bold text-slate-950">Pozostałe kursy i zajęcia online</h3>
+              <h3 className="font-bold text-slate-950">Pozostałe kursy stacjonarne</h3>
               <p className="mt-2 text-sm leading-6 text-slate-600">Zapytaj o aktualny koszt i dostępne terminy przed podjęciem decyzji.</p>
               <Link href="/#kontakt" className="mt-4 inline-block text-sm font-bold text-[#731ce6] hover:underline">Zapytaj o cenę →</Link>
             </article>
           </div>
           <p className="mt-5 text-xs leading-5 text-slate-600">Ceny wybranych zajęć według oferty organizatorów na sezon 2026/2027, sprawdzone 13.12.2026. Niektóre kursy wymagają osobnego zakupu podręcznika. Aktualne warunki, dodatkowe opłaty i dostępność znajdziesz w systemie zapisów.</p>
+          <div className="mt-8 border-t border-[#eadcff] pt-6">
+            <h3 className="text-2xl font-bold text-slate-950">Worldspeak Online</h3>
+            <p className="mt-2 text-sm leading-6 text-slate-600">Lekcje na żywo z lektorem. Opłata miesięczna zależy od liczby zaplanowanych zajęć.</p>
+            <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                {name:"Grupowe",detail:"1 lub 2 razy w tygodniu",price:35},
+                {name:"Indywidualne",detail:"30 minut",price:70},
+                {name:"Indywidualne",detail:"45 minut",price:90},
+                {name:"Indywidualne",detail:"60 minut",price:120},
+              ].map(item => (
+                <article key={item.detail} className="rounded-2xl border border-[#eadcff] bg-[#fcf9ff] p-5">
+                  <h4 className="font-bold text-slate-950">{item.name}</h4>
+                  <p className="mt-1 text-sm text-slate-600">{item.detail}</p>
+                  <p className="mt-3 text-3xl font-bold tracking-tight text-[#591ab1]">{item.price} zł <span className="text-sm font-normal text-slate-600">/ lekcję</span></p>
+                  <p className="mt-2 text-sm text-slate-600">Przykład: 4 lekcje – {item.price * 4} zł</p>
+                </article>
+              ))}
+            </div>
+            <p className="mt-4 text-sm leading-6 text-slate-600">Zgłoszenie do grupy jest bezpłatne. Grupa startuje po potwierdzeniu minimum 4 uczestników; dopiero wtedy następuje płatność.</p>
+            <p className="mt-2 text-xs text-slate-600">Stawki według panelu z 4.10.2026; aktualna cena i dostępność wymagają potwierdzenia przed zapisem.</p>
+            <a href="https://online.worldspeak.pl/zapisy" className="mt-4 inline-flex rounded-full bg-[#731ce6] px-5 py-3 text-sm font-bold text-white hover:bg-[#591ab1]">Sprawdź kursy online →</a>
+          </div>
         </div>
       </section>
       <WhySection />
