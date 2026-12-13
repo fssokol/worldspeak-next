@@ -12,6 +12,7 @@ type Course = {
   details: string
   url: string
   location?: string
+  monthlyPrice?: number
 }
 
 const lecturerInfo: Record<LecturerKey, { name: string; description: string; photo?: string }> = {
@@ -50,12 +51,14 @@ const courses: Record<Language, Partial<Record<LecturerKey, Course[]>>> = {
         details: "5–6 lat • poniedziałek + środa, 16:30–17:15",
         location: "Branickiego 17",
         url: "https://www.strefazajec.pl/course/view/id/86844",
+        monthlyPrice: 260,
       },
       {
         name: "Egzamin 8-klasisty",
         details: "13–15 lat • poniedziałek + środa, 17:30–18:30",
         location: "Branickiego 17",
         url: "https://www.strefazajec.pl/course/view/id/86845",
+        monthlyPrice: 300,
       },
       {
         name: "Konwersacje dla licealistów",
@@ -68,6 +71,7 @@ const courses: Record<Language, Partial<Record<LecturerKey, Course[]>>> = {
         details: "Dorośli 18+ • środa, 19:30–20:30",
         location: "Branickiego 17",
         url: "https://www.strefazajec.pl/course/view/id/86848",
+        monthlyPrice: 192,
       },
       {
         name: "Świetlica z angielskim – SP 358, kl. 3b",
@@ -96,12 +100,14 @@ const courses: Record<Language, Partial<Record<LecturerKey, Course[]>>> = {
         details: "Od 9 lat • wtorek, godzina ustalana indywidualnie",
         location: "Branickiego 17",
         url: "https://www.strefazajec.pl/course/view/id/98053",
+        monthlyPrice: 360,
       },
       {
         name: "Tween English",
         details: "Uczniowie klas 4–6 • wtorek, 18:25–19:25",
         location: "Branickiego 17",
         url: "https://www.strefazajec.pl/course/view/id/86857",
+        monthlyPrice: 192,
       },
     ],
     zuzanna: [
@@ -134,6 +140,7 @@ const courses: Record<Language, Partial<Record<LecturerKey, Course[]>>> = {
         details: "18+ • czwartek, 19:40–20:40",
         location: "Branickiego 17",
         url: "https://www.strefazajec.pl/course/view/id/87317",
+        monthlyPrice: 192,
       },
     ],
   },
@@ -268,6 +275,7 @@ export default function WilanowPage() {
                   <p className="mt-2 text-sm leading-6 text-slate-600">
                     {course.details}
                   </p>
+                  {course.monthlyPrice !== undefined && <p className="mt-4 text-2xl font-bold text-[#591ab1]">{course.monthlyPrice} zł <span className="text-sm font-normal text-slate-600">/ mies.</span></p>}
                   <div className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-[#7a20f2]">
                     {course.url === "/#kontakt" ? "Zapytaj o termin" : "Przejdź do zapisów"}
                     <span className="transition group-hover:translate-x-1" aria-hidden="true">→</span>
@@ -336,7 +344,7 @@ export default function WilanowPage() {
                     {Object.entries(courses[lang]).flatMap(([key, items]) => (items ?? []).map(course => (
                       <li key={`${key}-${course.url}-${course.name}`}>
                         <a href={course.url} target={course.url.startsWith("https://") ? "_blank" : undefined} rel={course.url.startsWith("https://") ? "noopener noreferrer" : undefined} className="font-medium text-[#7a20f2] hover:underline">{course.name}</a>
-                        <p className="text-sm text-slate-600">{lecturerInfo[key as LecturerKey].name}{course.location ? ` • ${course.location}` : ""}</p>
+                        <p className="text-sm text-slate-600">{lecturerInfo[key as LecturerKey].name}{course.location ? ` • ${course.location}` : ""}{course.monthlyPrice !== undefined ? ` • ${course.monthlyPrice} zł/mies.` : ""}</p>
                       </li>
                     )))}
                   </ul>
