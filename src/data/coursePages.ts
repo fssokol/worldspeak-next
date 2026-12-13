@@ -63,6 +63,6 @@ export const coursePages = [
       { title: "Jak wyglądają lekcje?", body: "Dwie osoby, jeden lektor i 60 minut wspólnej praktyki angielskiego lub hiszpańskiego. Ustalamy termin i dobieramy materiał do poziomu obu uczestników." },
       { title: "Cena i zgłoszenia", body: "65 zł od osoby za 60 minut, czyli 130 zł za parę. Cztery spotkania to 260 zł od osoby. Rozliczenie według liczby zaplanowanych lekcji. Zgłoszenie jest bezpłatne; potwierdzamy dostępność i termin przed rozpoczęciem zajęć." },
     ],
-    links: [{ label: "Poznaj Duo i zgłoś zainteresowanie", href: "/zajecia-online#duo" }],
+    links: [{ label: "Poznaj Duo i zgłoś zainteresowanie", href: "/duo" }],
   },
 ] as const
