@@ -79,11 +79,11 @@ export default function TeamSection() {
             </Link>
           </div>
 
-          <div className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-7 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
             {team.map((person) => (
               <article
                 key={person.name}
-                className="flex h-full flex-col overflow-hidden rounded-[1.7rem] border border-[#eadcff] bg-[#fcf9ff] shadow-[0_12px_42px_rgba(74,35,130,0.06)]"
+                className="ws-person flex h-full flex-col overflow-hidden"
               >
                 <div className="relative aspect-[4/5] overflow-hidden bg-gradient-to-br from-[#f6efff] via-[#ede0ff] to-[#d7b9ff]">
                   <Image
@@ -94,7 +94,7 @@ export default function TeamSection() {
                     className="object-cover object-top"
                   />
                 </div>
-                <div className="flex flex-1 flex-col px-5 pb-6 pt-5">
+                <div className="flex flex-1 flex-col pb-6 pt-6">
                   <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#8b2cf5]">
                     {person.role}
                   </p>
@@ -116,3 +116,4 @@ export default function TeamSection() {
     </section>
   )
 }
+

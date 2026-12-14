@@ -1,6 +1,6 @@
 "use client"
 
-import type { MouseEvent } from "react"
+import { useState, type MouseEvent } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
@@ -23,6 +23,7 @@ function scrollToElement(id: string) {
 
 export default function Header() {
   const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
 
   const handleLogoClick = (event: MouseEvent<HTMLAnchorElement>) => {
     event.preventDefault()
@@ -79,6 +80,18 @@ export default function Header() {
 
     window.location.assign("/#kontakt")
   }
+
+  if (pathname === "/") return (
+    <header className="ws-header">
+      <div className="ws-header-inner">
+        <Link href="/" onClick={handleLogoClick} className="ws-brand"><Image src="/logo-mark.png" alt="" width={44} height={44} /><span>Worldspeak<small>WARSZAWA · ONLINE</small></span></Link>
+        <nav className="ws-desktop-nav" aria-label="Menu główne"><a href="#kursy">Zajęcia</a><a href="#cennik">Ceny</a><a href="#onas">O nas</a><a href="#kontakt">Kontakt</a></nav>
+        <a href="#kontakt" className="ws-header-cta">Porozmawiajmy <span aria-hidden="true">↗</span></a>
+        <button type="button" className="ws-menu-toggle" aria-expanded={menuOpen} aria-controls="ws-mobile-menu" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? "Zamknij −" : "Menu +"}</button>
+      </div>
+      {menuOpen && <nav id="ws-mobile-menu" className="ws-mobile-nav" aria-label="Menu mobilne">{[["Zajęcia","kursy"],["Ceny","cennik"],["O nas","onas"],["Kontakt","kontakt"]].map(([label,id]) => <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}>{label} ↗</a>)}</nav>}
+    </header>
+  )
 
   return (
     <header className="sticky top-0 z-50 border-b border-[#eadcff] bg-white/92 backdrop-blur-xl">
@@ -181,3 +194,4 @@ export default function Header() {
     </header>
   )
 }
+

@@ -40,7 +40,7 @@ const faqItems = [
 export default function FaqSection() {
   return (
     <section id="faq" className="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
-      <div className="section-shell rounded-[2.2rem] p-5 sm:rounded-[2.6rem] sm:p-8 lg:p-10">
+      <div className="ws-faq-inner">
         <div className="max-w-2xl">
           <div className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#8b2cf5]">
             FAQ
@@ -54,9 +54,9 @@ export default function FaqSection() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-4 md:grid-cols-2">
+        <div className="mt-10 grid gap-0">
           {faqItems.map((item) => (
-            <details key={item.id} className="group rounded-[1.8rem] border border-[#eadcff] bg-white/90 p-5 shadow-[0_16px_40px_rgba(120,46,214,0.06)] sm:rounded-[2rem] sm:p-6">
+            <details key={item.id} className="group border-b border-[#dad3cb] py-6">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-slate-950">
                 <span>{item.question}</span>
                 <span aria-hidden="true" className="text-[#8b2cf5] group-open:hidden">+</span>
@@ -70,3 +70,4 @@ export default function FaqSection() {
     </section>
   )
 }
+
