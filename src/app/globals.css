@@ -188,3 +188,8 @@ body:has(.premium-home) footer { background:#faf8f4; border-color:#ded7d1; }
 .ws-anchor { display:block; scroll-margin-top:110px; }
 #stacjonarne { scroll-margin-top:110px; }
 @media(max-width:700px) { .ws-simple-hero { padding:32px 24px; }.ws-simple-hero nav { gap:10px; }.ws-simple-hero .ws-button { width:100%; }.premium-home .ws-price { padding:22px 0; }.premium-home .ws-price h3 { margin-top:10px; }.premium-home .ws-price-grid { gap:0; }.premium-home .ws-section-intro h2,.premium-home .ws-local-heading { font-size:32px; } }
+
+.premium-home .ws-portrait-close { object-position:50% 55%; transform:scale(1.45); }
+.ws-location-group { margin-top:32px; scroll-margin-top:110px; }
+.ws-location-group > h3 { font-family:var(--font-display); font-size:30px; margin-bottom:18px; }
+.ws-price-table h4 { font-size:15px; font-weight:600; }

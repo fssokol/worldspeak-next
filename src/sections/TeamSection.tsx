@@ -87,7 +87,7 @@ export default function TeamSection() {
                     alt={`Portret: ${person.name}`}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                    className="object-cover object-top"
+                    className={person.photo.includes("wiktoria") ? "object-cover object-top" : "ws-portrait-close object-cover"}
                   />
                 </div>
                 <div className="flex flex-1 flex-col pb-6 pt-6">

@@ -85,11 +85,11 @@ export default function Header() {
     <header className="ws-header">
       <div className="ws-header-inner">
         <Link href="/" onClick={handleLogoClick} className="ws-brand"><Image src="/logo-mark.png" alt="" width={44} height={44} /><span>Worldspeak<small>WARSZAWA · ONLINE</small></span></Link>
-        <nav className="ws-desktop-nav" aria-label="Menu główne"><a href="#kursy">Online</a><a href="#stacjonarne">Warszawa</a><a href="#onas">O nas</a><a href="#kontakt">Kontakt</a></nav>
+        <nav className="ws-desktop-nav" aria-label="Menu główne"><a href="#kursy">Online</a><a href="#wilanow">Wilanów</a><a href="#mokotow">Mokotów</a><a href="#onas">O nas</a><a href="#kontakt">Kontakt</a></nav>
         <a href="#kontakt" className="ws-header-cta">Porozmawiajmy <span aria-hidden="true">↗</span></a>
         <button type="button" className="ws-menu-toggle" aria-expanded={menuOpen} aria-controls="ws-mobile-menu" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? "Zamknij −" : "Menu +"}</button>
       </div>
-      {menuOpen && <nav id="ws-mobile-menu" className="ws-mobile-nav" aria-label="Menu mobilne">{[["Online","kursy"],["Warszawa","stacjonarne"],["O nas","onas"],["Kontakt","kontakt"]].map(([label,id]) => <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}>{label} ↗</a>)}</nav>}
+      {menuOpen && <nav id="ws-mobile-menu" className="ws-mobile-nav" aria-label="Menu mobilne">{[["Online","kursy"],["Wilanów","wilanow"],["Mokotów","mokotow"],["O nas","onas"],["Kontakt","kontakt"]].map(([label,id]) => <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}>{label} ↗</a>)}</nav>}
     </header>
   )
 

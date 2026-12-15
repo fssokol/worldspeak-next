@@ -48,7 +48,7 @@ export default function Page() {
           <p className="ws-price-note">Grupy ruszają od 4 osób — zgłoszenie jest bezpłatne. Duo: 130 zł za parę. Opłata miesięczna zależy od liczby lekcji. Termin potwierdzamy przed rozpoczęciem zajęć.</p>
           <div className="ws-local-prices" id="stacjonarne">
             <h2 className="ws-local-heading">Zajęcia w Warszawie</h2>
-            <div className="ws-price-table">{prices.map(item => <article key={item.name}><div><h3>{item.name}</h3><p>{item.place}</p></div><p className="ws-local-amount">{item.price} zł <span>/ mies.</span></p><a href={item.url} target="_blank" rel="noopener noreferrer" aria-label={`Szczegóły i zapisy: ${item.name}`}>Zapisy ↗</a></article>)}</div>
+            {(["Wilanów", "Mokotów"] as const).map(place => <section key={place} id={place === "Wilanów" ? "wilanow" : "mokotow"} className="ws-location-group"><h3>{place}</h3><div className="ws-price-table">{prices.filter(item => item.place.startsWith(place)).map(item => <article key={item.name}><div><h4>{item.name}</h4><p>{item.place.replace(place + " · ", "")}</p></div><p className="ws-local-amount">{item.price} zł <span>/ mies.</span></p><a href={item.url} target="_blank" rel="noopener noreferrer" aria-label={`Zapisy: ${item.name}, ${place}`}>Zapisy →</a></article>)}</div></section>)}
             <p className="ws-price-note">Ceny według oferty organizatorów na sezon 2026/2027, sprawdzone 13.12.2026. Niektóre zajęcia wymagają zakupu podręcznika. Szczegóły i dostępność znajdziesz w systemie zapisów. O pozostałe kursy <a href="#kontakt">zapytaj nas</a>.</p>
           </div>
         </div>
