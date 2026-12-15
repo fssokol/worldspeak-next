@@ -46,7 +46,7 @@ export default function TeamSection() {
               O nas
             </p>
             <h2 className="mt-4 text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl">
-              Za każdą dobrą lekcją stoją ludzie.
+              Poznaj Worldspeak.
             </h2>
           </div>
           <div className="max-w-2xl">
@@ -56,11 +56,7 @@ export default function TeamSection() {
               Stawiamy na kameralne zajęcia, świadomy dobór materiałów i język,
               którego naprawdę używa się poza salą lekcyjną.
             </p>
-            <p className="mt-4 text-base leading-7 text-slate-600">
-              Zależy nam na tym, żeby każdy kursant czuł się swobodnie,
-              rozumiał swoje postępy i miał przestrzeń do zadawania pytań,
-              popełniania błędów oraz budowania pewności siebie.
-            </p>
+
           </div>
         </div>
 
@@ -104,9 +100,7 @@ export default function TeamSection() {
                   <p className="mt-1 text-sm font-semibold text-slate-700">
                     {person.subjects}
                   </p>
-                  <p className="mt-4 flex-1 text-sm leading-6 text-slate-600">
-                    {person.description}
-                  </p>
+
                 </div>
               </article>
             ))}

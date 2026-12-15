@@ -163,3 +163,28 @@ body:has(.premium-home) footer { background:#faf8f4; border-color:#ded7d1; }
  .ws-review-grid { grid-template-columns:1fr; gap:44px; }.ws-review-grid figcaption { margin-top:18px; }.premium-home #onas > div,.premium-home #kontakt > div { padding:72px 24px; }.premium-home #faq { padding:72px 24px; }.premium-home #onas #zespol > div:first-child a { margin-top:10px; }.premium-home #kontakt .lg\:grid-cols-\[0\.9fr_1\.1fr\] { gap:36px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .premium-home *, .ws-header * { transition:none; } }
+
+/* Direct course selection: prices and signup visible together. */
+.ws-simple-hero { max-width:1248px; margin:auto; padding:56px 40px; }
+.ws-simple-hero h1 { font-size:clamp(2.6rem,5vw,4.4rem); line-height:1.12; margin:18px 0; }
+.ws-simple-hero > p:not(.ws-eyebrow) { color:#665f66; font-size:16px; }
+.ws-simple-hero nav { display:flex; flex-wrap:wrap; gap:16px; margin-top:26px; }
+.ws-button-light { background:transparent; color:#493747; border:1px solid #a6929e; }
+.ws-button-light:hover { color:white; }
+.premium-home .ws-section { padding-top:48px; padding-bottom:48px; }
+.premium-home .ws-section-intro { margin-bottom:30px; }
+.premium-home .ws-section-intro h2 { margin-top:0; font-size:38px; }
+.premium-home .ws-section-intro p { margin-top:12px; color:#665f66; }
+.premium-home .ws-price-amount { margin-top:14px; font-size:48px; }
+.premium-home .ws-price .ws-text-link { margin-top:24px; padding:12px 20px; background:#493747; color:white; border:0; }
+.premium-home .ws-local-prices { margin-top:36px; border-bottom:0; }
+.premium-home .ws-local-heading { font-size:38px; margin:32px 0 24px; }
+.premium-home .ws-price-table article { padding:16px 0; }
+.premium-home .ws-price-table article > a { padding:12px 0; text-decoration:underline; text-underline-offset:4px; }
+.premium-home #onas > div,.premium-home #kontakt > div { padding-top:48px; padding-bottom:48px; }
+.premium-home #onas h2,.premium-home #kontakt h2 { font-size:38px; }
+.premium-home #zespol { margin-top:28px; }
+.premium-home #zespol .aspect-\[4\/5\] { aspect-ratio:1; }
+.ws-anchor { display:block; scroll-margin-top:110px; }
+#stacjonarne { scroll-margin-top:110px; }
+@media(max-width:700px) { .ws-simple-hero { padding:32px 24px; }.ws-simple-hero nav { gap:10px; }.ws-simple-hero .ws-button { width:100%; }.premium-home .ws-price { padding:22px 0; }.premium-home .ws-price h3 { margin-top:10px; }.premium-home .ws-price-grid { gap:0; }.premium-home .ws-section-intro h2,.premium-home .ws-local-heading { font-size:32px; } }
