@@ -54,6 +54,27 @@ export default function Page() {
         </div>
       </section>
       <TeamSection />
+      <section id="opinie" className="border-y border-[#ded7d1] bg-[#f7f3ee]">
+        <div className="ws-section">
+          <div className="grid items-center gap-8 md:grid-cols-[1.1fr_0.9fr]">
+            <div>
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#604759]">Google Maps</p>
+              <h2>Opinie o Worldspeak</h2>
+              <p className="mt-4 max-w-xl leading-relaxed text-[#665f66]">
+                Przeczytaj aktualne opinie kursantów i rodziców na naszej wizytówce Google.
+              </p>
+            </div>
+            <div className="flex flex-col items-start gap-4 md:items-end">
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Worldspeak%20Warszawa&amp;query_place_id=ChIJ59QqTmag-KQRDqUKaebGygM" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 rounded-full bg-[#604759] px-7 py-4 font-semibold text-white hover:bg-[#302833]">
+                Zobacz opinie w Google <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://search.google.com/local/writereview?placeid=ChIJ59QqTmag-KQRDqUKaebGygM" target="_blank" rel="noopener noreferrer" className="ws-text-link">
+                Dodaj swoją opinię <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
       <ContactSection />
     </main>
   )
