@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next"
-import { coursePages } from "@/data/coursePages"
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = "https://worldspeak.pl"
@@ -11,12 +10,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: `${siteUrl}/wilanow`,
+      url: `${siteUrl}/zajecia-online`,
       changeFrequency: "weekly",
       priority: 0.9,
     },
-    { url: `${siteUrl}/mokotow` },
-    ...coursePages.map(course => ({ url: `${siteUrl}/kursy/${course.slug}` })),
     {
       url: `${siteUrl}/polityka-prywatnosci`,
       changeFrequency: "yearly",

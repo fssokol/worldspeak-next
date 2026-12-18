@@ -32,7 +32,7 @@ const lecturerInfo: Record<LecturerKey, { name: string; description: string; pho
   },
   zuzanna: {
     name: "Zuzanna Towarek-Gutierrez",
-    description: "Język angielski i hiszpański • hiszpański dla dorosłych i zajęcia indywidualne",
+    description: "Język angielski i hiszpański • zajęcia indywidualne i grupowe",
     photo: "/lektorzy/zuzanna-towarek-gutierrez.jpg",
   },
 }
@@ -68,6 +68,18 @@ const courses: Record<Language, Partial<Record<LecturerKey, Course[]>>> = {
         details: "Dorośli 18+ • środa, 19:30–20:30",
         location: "Branickiego 17",
         url: "https://www.strefazajec.pl/course/view/id/86848",
+      },
+      {
+        name: "Hello English",
+        details: "4–6 lat • wtorek, 16:30–17:15",
+        location: "Branickiego 17",
+        url: "https://www.strefazajec.pl/course/view/id/86855",
+      },
+      {
+        name: "English for Kids",
+        details: "7–10 lat • wtorek, 17:20–18:20",
+        location: "Branickiego 17",
+        url: "https://www.strefazajec.pl/course/view/id/86856",
       },
       {
         name: "Świetlica z angielskim – SP 358, kl. 3b",
@@ -130,6 +142,18 @@ const courses: Record<Language, Partial<Record<LecturerKey, Course[]>>> = {
         url: "https://www.strefazajec.pl/instruktor/Zuzanna-Towarek",
       },
       {
+        name: "Język hiszpański dla dzieci",
+        details: "8–10 lat • czwartek, 17:30–18:30",
+        location: "Branickiego 17",
+        url: "https://www.strefazajec.pl/course/view/id/86867",
+      },
+      {
+        name: "Język hiszpański dla młodzieży",
+        details: "14–17 lat • czwartek, 18:35–19:35",
+        location: "Branickiego 17",
+        url: "https://www.strefazajec.pl/course/view/id/87315",
+      },
+      {
         name: "Język hiszpański dla dorosłych",
         details: "18+ • czwartek, 19:40–20:40",
         location: "Branickiego 17",
@@ -172,14 +196,14 @@ export default function WilanowPage() {
           </div>
           <h1 className="mt-5 text-4xl font-bold tracking-tight text-slate-950 sm:text-5xl">
             {!language
-              ? "Angielski i hiszpański w Wilanowie"
+              ? "Jakiego języka chcesz się uczyć?"
               : lecturer
                 ? `Zajęcia: ${lecturerInfo[lecturer].name}`
                 : "Wybierz lektora"}
           </h1>
           <p className="mt-4 text-lg leading-8 text-slate-600">
             {!language
-              ? "Kursy językowe w Warszawie-Wilanowie dla dzieci, młodzieży i dorosłych. Wybierz język, a następnie lektora i zajęcia."
+              ? "Najpierw wybierz język, a potem pokażemy dostępnych lektorów."
               : lecturer
                 ? "Wybierz konkretne zajęcia. Każdy przycisk prowadzi bezpośrednio do właściwych zapisów w Strefie Zajęć."
                 : "Wybierz osobę prowadzącą, aby zobaczyć konkretne grupy i zajęcia."}
@@ -200,7 +224,7 @@ export default function WilanowPage() {
                 Język angielski
               </h2>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                Angielski dla przedszkolaków i uczniów, przygotowanie do egzaminu ósmoklasisty, konwersacje dla licealistów i dorosłych oraz lekcje indywidualne.
+                Zajęcia z Wiktorią Symeczko, Alicją Gołaszewską, Weroniką Krych lub Zuzanną Towarek-Gutierrez.
               </p>
               <div className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#7a20f2]">
                 Wybierz angielski
@@ -220,7 +244,7 @@ export default function WilanowPage() {
                 Język hiszpański
               </h2>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                Hiszpański dla dorosłych oraz lekcje indywidualne dla dzieci, młodzieży i dorosłych.
+                Hiszpański z Alicją Gołaszewską lub Zuzanną Towarek-Gutierrez.
               </p>
               <div className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#7a20f2]">
                 Wybierz hiszpański
@@ -323,27 +347,6 @@ export default function WilanowPage() {
               })}
             </div>
           </>
-        )}
-        {!language && (
-          <section className="mt-14 border-t border-[#eadcff] pt-8">
-            <h2 className="text-3xl font-bold text-slate-950">Oferta kursów w Wilanowie</h2>
-            <p className="mt-3 max-w-3xl leading-7 text-slate-600">Zobacz rodzaje zajęć i przejdź do zapisów bezpośrednio w Strefie Zajęć. Aktualne terminy i dostępność potwierdź w systemie organizatora.</p>
-            <div className="mt-6 grid gap-5 md:grid-cols-2">
-              {(["angielski", "hiszpanski"] as const).map(lang => (
-                <section key={lang} className="rounded-[1.6rem] border border-[#eadcff] bg-white p-6">
-                  <h3 className="text-xl font-semibold text-slate-950">{lang === "angielski" ? "Angielski" : "Hiszpański"}</h3>
-                  <ul className="mt-4 space-y-3">
-                    {Object.entries(courses[lang]).flatMap(([key, items]) => (items ?? []).map(course => (
-                      <li key={`${key}-${course.url}-${course.name}`}>
-                        <a href={course.url} target={course.url.startsWith("https://") ? "_blank" : undefined} rel={course.url.startsWith("https://") ? "noopener noreferrer" : undefined} className="font-medium text-[#7a20f2] hover:underline">{course.name}</a>
-                        <p className="text-sm text-slate-600">{lecturerInfo[key as LecturerKey].name}{course.location ? ` • ${course.location}` : ""}</p>
-                      </li>
-                    )))}
-                  </ul>
-                </section>
-              ))}
-            </div>
-          </section>
         )}
       </div>
     </main>
