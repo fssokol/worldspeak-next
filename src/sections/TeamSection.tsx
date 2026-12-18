@@ -46,7 +46,7 @@ export default function TeamSection() {
               O nas
             </p>
             <h2 className="mt-4 text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl">
-              Poznaj Worldspeak.
+              Za każdą dobrą lekcją stoją ludzie.
             </h2>
           </div>
           <div className="max-w-2xl">
@@ -56,7 +56,11 @@ export default function TeamSection() {
               Stawiamy na kameralne zajęcia, świadomy dobór materiałów i język,
               którego naprawdę używa się poza salą lekcyjną.
             </p>
-
+            <p className="mt-4 text-base leading-7 text-slate-600">
+              Zależy nam na tym, żeby każdy kursant czuł się swobodnie,
+              rozumiał swoje postępy i miał przestrzeń do zadawania pytań,
+              popełniania błędów oraz budowania pewności siebie.
+            </p>
           </div>
         </div>
 
@@ -75,11 +79,11 @@ export default function TeamSection() {
             </Link>
           </div>
 
-          <div className="mt-7 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {team.map((person) => (
               <article
                 key={person.name}
-                className="ws-person flex h-full flex-col overflow-hidden"
+                className="flex h-full flex-col overflow-hidden rounded-[1.7rem] border border-[#eadcff] bg-[#fcf9ff] shadow-[0_12px_42px_rgba(74,35,130,0.06)]"
               >
                 <div className="relative aspect-[4/5] overflow-hidden bg-gradient-to-br from-[#f6efff] via-[#ede0ff] to-[#d7b9ff]">
                   <Image
@@ -87,10 +91,10 @@ export default function TeamSection() {
                     alt={`Portret: ${person.name}`}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                    className={person.photo.includes("wiktoria") ? "object-cover object-top" : "ws-portrait-close object-cover"}
+                    className="object-cover object-top"
                   />
                 </div>
-                <div className="flex flex-1 flex-col pb-6 pt-6">
+                <div className="flex flex-1 flex-col px-5 pb-6 pt-5">
                   <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#8b2cf5]">
                     {person.role}
                   </p>
@@ -100,7 +104,9 @@ export default function TeamSection() {
                   <p className="mt-1 text-sm font-semibold text-slate-700">
                     {person.subjects}
                   </p>
-
+                  <p className="mt-4 flex-1 text-sm leading-6 text-slate-600">
+                    {person.description}
+                  </p>
                 </div>
               </article>
             ))}
@@ -110,4 +116,3 @@ export default function TeamSection() {
     </section>
   )
 }
-

@@ -19,17 +19,17 @@ export default function ContactSection() {
         </p>
 
         <div className="mt-10 grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
-          <div className="ws-contact-panel">
+          <div className="rounded-[2rem] border border-[#eadcff] bg-white p-8 shadow-[0_18px_50px_rgba(120,46,214,0.08)]">
             <h3 className="text-3xl font-bold text-slate-950">Porozmawiajmy!</h3>
             <p className="mt-4 text-slate-600">
               Krótka wiadomość wystarczy, żeby rozpocząć.
             </p>
 
             <div className="mt-6 space-y-4">
-              <div className="py-4 border-b border-[#dad3cb]">
+              <div className="rounded-2xl border border-[#eadcff] p-4">
                 Warszawa oraz zajęcia online
               </div>
-              <div className="py-4 border-b border-[#dad3cb]">
+              <div className="rounded-2xl border border-[#eadcff] p-4">
                 {companyInfo.email}
               </div>
             </div>
@@ -64,7 +64,7 @@ export default function ContactSection() {
             </div>
           </div>
 
-          <div className="ws-contact-panel">
+          <div className="rounded-[2rem] border border-[#eadcff] bg-white p-8 shadow-[0_18px_50px_rgba(120,46,214,0.08)]">
             <h3 className="text-3xl font-bold text-slate-950">Napisz do nas!</h3>
             <p className="mt-4 text-slate-600">
               Wypełnij formularz, a Worldspeak pomoże dobrać odpowiednią formę
@@ -87,4 +87,3 @@ export default function ContactSection() {
     </section>
   )
 }
-
