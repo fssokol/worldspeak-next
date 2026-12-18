@@ -2,6 +2,7 @@ import Image from "next/image"
 import {
   companyInfo,
   featuredGoogleReviews,
+  googleReviewsShareUrl,
 } from "@/data/companyInfo"
 
 export default function WhySection() {
@@ -93,7 +94,7 @@ export default function WhySection() {
             </div>
 
             <a
-              href="https://www.google.com/maps/search/?api=1&query=Worldspeak%20Warszawa&query_place_id=ChIJ59QqTmag-KQRDqUKaebGygM"
+              href={googleReviewsShareUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-full border border-[#eadcff] bg-white px-5 py-2.5 text-sm font-semibold text-slate-900 transition hover:border-[#caa7ff]"
@@ -102,7 +103,6 @@ export default function WhySection() {
             </a>
           </div>
 
-          <a href="https://search.google.com/local/writereview?placeid=ChIJ59QqTmag-KQRDqUKaebGygM" target="_blank" rel="noopener noreferrer" className="mt-5 inline-block text-sm font-semibold text-[#731ce6] underline underline-offset-4">Dodaj swoją opinię w Google →</a>
           <div className="mt-8 grid gap-6 lg:grid-cols-3">
             {featuredGoogleReviews.map((item, index) => (
               <div

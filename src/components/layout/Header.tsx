@@ -102,7 +102,7 @@ export default function Header() {
           </div>
         </Link>
 
-        <nav className="hidden items-center gap-4 text-sm font-medium text-slate-600 lg:flex">
+        <nav className="hidden items-center gap-6 text-[15px] font-medium text-slate-600 lg:flex">
           <Link
             href="/zajecia-online"
             onClick={handleOnlineClick}
@@ -126,8 +126,6 @@ export default function Header() {
           >
             Zajęcia Wilanów
           </Link>
-
-          <Link href="/#cennik" onClick={handleSectionClick("cennik")} className="font-semibold text-[#731ce6] hover:underline">Cennik</Link>
 
           <Link
             href="/#onas"
@@ -172,7 +170,6 @@ export default function Header() {
       </div>
       <nav aria-label="Menu mobilne" className="mx-auto flex max-w-7xl gap-2 overflow-x-auto px-4 pb-3 text-sm font-semibold text-slate-700 lg:hidden">
         <Link href="/#kursy" className="shrink-0 rounded-full border border-[#eadcff] px-3 py-2">Kursy</Link>
-        <Link href="/#cennik" className="shrink-0 rounded-full border border-[#d8c0fa] px-3 py-2 text-[#731ce6]">Cennik</Link>
         <Link href="/wilanow" className="shrink-0 rounded-full border border-[#eadcff] px-3 py-2">Wilanów</Link>
         <Link href="/mokotow" className="shrink-0 rounded-full border border-[#eadcff] px-3 py-2">Mokotów</Link>
         <Link href="/kursy/angielski-online" className="shrink-0 rounded-full border border-[#eadcff] px-3 py-2">Online</Link>
