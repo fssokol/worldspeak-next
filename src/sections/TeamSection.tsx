@@ -7,7 +7,7 @@ const team = [
     role: "Założycielka Worldspeak",
     subjects: "Język angielski i francuski",
     description:
-      "Absolwentka filologii na Uniwersytecie Warszawskim. Doświadczenie zdobywała, prowadząc zajęcia dla dzieci, młodzieży i dorosłych. W Worldspeak odpowiada za kierunek rozwoju szkoły, programy i jakość nauczania.",
+      "Absolwentka Uniwersytetu Warszawskiego z bogatym doświadczeniem. Prowadzi zajęcia dla wszystkich grup wiekowych. W Worldspeak odpowiada za kierunek rozwoju szkoły, programy i jakość nauczania.",
     photo: "/lektorzy/wiktoria-symeczko.jpg",
   },
   {
@@ -15,7 +15,7 @@ const team = [
     role: "Lektorka",
     subjects: "Język angielski i hiszpański",
     description:
-      "Studiuje lingwistykę stosowaną na Uniwersytecie Warszawskim. Prowadzi lekcje indywidualne oraz Tween English dla uczniów klas 4–6. Stawia na uważność, kreatywność i atmosferę sprzyjającą swobodnej komunikacji.",
+      "Studiuje lingwistykę stosowaną na UW. Prowadzi lekcje indywidualne oraz Tween English dla uczniów klas 4–6. Stawia na uważność, kreatywność i atmosferę sprzyjającą swobodnej komunikacji.",
     photo: "/lektorzy/alicja-golaszewska.jpg",
   },
   {
@@ -31,7 +31,7 @@ const team = [
     role: "Lektorka",
     subjects: "Język hiszpański i angielski",
     description:
-      "Prowadzi lekcje indywidualne i grupowe. Podczas zajęć pomaga rozwijać komunikację i pewność w używaniu języka, dobierając tempo i materiał do potrzeb uczestników.",
+      "Absolwentka lingwistyki stosowanej i założycielka koła naukowego ExplorAndes na UW. Prowadzi hiszpański dla dorosłych oraz zajęcia indywidualne, a swoją pasją i uśmiechem zaraża miłością do kultury latynoamerykańskiej.",
     photo: "/lektorzy/zuzanna-towarek-gutierrez.jpg",
   },
 ] as const
